@@ -1,0 +1,14 @@
+[
+  {
+    "nome": "Anais",
+    "email": "anacdccd@test.com",
+    "password": "1234567",
+    "administrador": "true"
+  },
+  {
+    "nome": "Brunito",
+    "email": "brunodcf@test.com",
+    "password": "abcdef",
+    "administrador": "false"
+  }
+]
